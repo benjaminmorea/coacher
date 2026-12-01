@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-01",
   "items": [
     {
       "id": "2025-frandsen-session-spike",
@@ -91,6 +91,46 @@
       "evidence": "meta-analyse",
       "source": "SportRxiv (prépublication), 2024",
       "url": "https://sportrxiv.org/index.php/server/preprint/view/460"
+    },
+    {
+      "id": "2026-hiit-temps-vo2max",
+      "added": "2026-12",
+      "topics": ["run", "ride"],
+      "title": "Intervalles : les fractions longues font passer plus de temps près de la VO2max",
+      "takeaway": "Sur 86 articles et 239 protocoles, les fractions de 2 min et plus donnent significativement plus de temps à 90 % et 95 % de la VO2max que les fractions de 30 s ou moins ; des fractions à intensité variable en donnent plus que des fractions régulières (SMD 0,80). Récupération active ou passive : pas de différence.",
+      "evidence": "meta-analyse",
+      "source": "BMC Sports Science, Medicine and Rehabilitation, 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13480085/"
+    },
+    {
+      "id": "2024-silva-oliveira-polarise",
+      "added": "2026-12",
+      "topics": ["run", "ride", "swim"],
+      "title": "Entraînement polarisé : un petit avantage sur la VO2peak, rien sur le chrono",
+      "takeaway": "Sur 17 études et 437 participants, le polarisé améliore un peu plus la VO2peak que les autres répartitions d'intensité (SMD 0,24), surtout sur moins de 12 semaines et chez les très entraînés. Aucune différence sur le contre-la-montre (SMD −0,01) ni sur la vitesse ou la puissance au seuil.",
+      "evidence": "meta-analyse",
+      "source": "Sports Medicine, 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11329428/"
+    },
+    {
+      "id": "2025-sommeil-privation-performance",
+      "added": "2026-12",
+      "topics": ["recovery", "run", "ride", "strength"],
+      "title": "Une nuit de sommeil perdue pénalise l'endurance, la puissance et la vitesse",
+      "takeaway": "Sur 45 études, la privation de sommeil réduit chez les sportifs l'endurance aérobie (SMD −0,66), la puissance explosive (−0,63), la force maximale (−0,35) et la vitesse (−0,52), et augmente la perception de l'effort (SMD 0,39). La perte en début de nuit pèse le plus.",
+      "evidence": "meta-analyse",
+      "source": "Frontiers in Physiology, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11996801/"
+    },
+    {
+      "id": "2025-proteines-complements-recuperation",
+      "added": "2026-12",
+      "topics": ["nutrition", "strength", "recovery"],
+      "title": "Compléments de protéines : un effet limité sur la performance et la récupération",
+      "takeaway": "Sur 75 études et 1 206 sportifs, les protéines en complément dépassent le placebo en force (SMD 0,72) et en endurance (0,37), mais tous les effets significatifs viennent d'essais où l'apport énergétique n'était pas égalisé. Un total d'environ 2 g/kg/jour paraît le plus efficace.",
+      "evidence": "meta-analyse",
+      "source": "Journal of the International Society of Sports Nutrition, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12777903"
     }
   ]
 }
